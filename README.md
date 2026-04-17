@@ -73,8 +73,7 @@ DIP_project/
 ### 1. Clone the repository
 
 ```bash
-git clone <repository-url>
-cd DIP_project
+git clone https://github.com/Revanthkolla16/DIP-Project.git
 ```
 
 ### 2. Start the Backend
@@ -191,7 +190,3 @@ The app opens at **http://localhost:5173**.
 | Language | JavaScript (frontend), Python 3.10+ (backend) |
 
 ---
-
-## 📄 License
-
-This project is for educational / academic purposes.
